@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubra a Jordânia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-dark">
+        <div class="container nav-container">
+            <a class="navbar-brand fw-bold" href="#inicio">
+                DESCUBRA A JORDÂNIA
+            </a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <div class="navbar-menu">
+                <ul class="navbar-nav">
+                    <li><a class="nav-link" href="#inicio">Início</a></li>
+                    <li><a class="nav-link" href="#historia">História</a></li>
+                    <li><a class="nav-link" href="#geografia">Geografia</a></li>
+                    <li><a class="nav-link" href="#cultura">Cultura</a></li>
+                    <li><a class="nav-link" href="#mapa">Mapa</a></li>
+                    <li><a class="nav-link" href="#realidade-virtual">Experiência VR</a></li>
+                    <li><a class="nav-link" href="sobre.html">Sobre Nós</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="subtitulo">EXPLORE O ORIENTE MÉDIO</p>
+                <h1>Descubra a Jordânia</h1>
+                <p>
+                    Uma viagem pela história, cultura e paisagens
+                    incríveis de um dos países mais fascinantes
+                    do Oriente Médio.
+                </p>
+                <a href="#historia" class="btn btn-explorar">
+                    Explorar agora →
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="historia" class="secao">
+            <div class="container">
+                <p class="identificacao">CONHEÇA O PAÍS</p>
+                <h2>Uma história milenar</h2>
+                <p class="texto-secao">
+                    A Jordânia está localizada no Oriente Médio e possui
+                    uma história marcada por antigas civilizações,
+                    impérios e importantes rotas comerciais.
+                    Seu território preserva construções históricas
+                    que ajudam a compreender o passado da humanidade.
+                </p>
+            </div>
+        </section>
+        <section id="geografia" class="secao destaque">
+            <div class="container">
+                <p class="identificacao">LOCALIZAÇÃO E NATUREZA</p>
+                <h2>Conhecendo a geografia</h2>
+                <p class="texto-secao">
+                    A Jordânia faz fronteira com países como Arábia
+                    Saudita, Iraque, Síria e Israel. Seu território
+                    apresenta desertos, montanhas, vales e o famoso
+                    Mar Morto.
+                </p>
+                <div class="row mt-5 g-4">
+                    <div class="col-md-4">
+                        <div class="card-info">
+                            <h3>Capital</h3>
+                            <p>Amã</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card-info">
+                            <h3>Continente</h3>
+                            <p>Ásia</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card-info">
+                            <h3>Idioma oficial</h3>
+                            <p>Árabe</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="cultura" class="secao">
+            <div class="container">
+                <p class="identificacao">TRADIÇÕES E COSTUMES</p>
+                <h2>Uma cultura rica em tradições</h2>
+                <p class="texto-secao">
+                    A cultura jordaniana é marcada pela hospitalidade,
+                    pela valorização da família, pela culinária
+                    tradicional e por costumes que atravessam gerações.
+                </p>
+            </div>
+        </section>
+
+        <section id="mapa" class="secao mapa-section">
+            <div class="container">
+                <p class="identificacao">DESCUBRA CADA DESTINO</p>
+                <h2>Explore os pontos turísticos da Jordânia</h2>
+                <p class="texto-secao">
+                    Escolha um destino e descubra suas paisagens,
+                    sua história e suas características.
+                </p>
+                <div class="destinos">
+                    <input type="radio" name="destino" id="petra" checked>
+                    <input type="radio" name="destino" id="wadi">
+                    <input type="radio" name="destino" id="mar">
+                    <input type="radio" name="destino" id="amman">
+                    <div class="botoes-destinos">
+                        <label for="petra">Petra</label>
+                        <label for="wadi">Wadi Rum</label>
+                        <label for="mar">Mar Morto</label>
+                        <label for="amman">Amã</label>
+                    </div>
+                    <div class="painel-destinos">
+                        <div class="info-destino info-petra">
+                            <img src="https://images.unsplash.com/photo-1579606032821-4e6161c81bd3" alt="Petra">
+                            <div class="info-texto">
+                                <span>01 • HISTÓRIA E PATRIMÔNIO</span>
+                                <h3>Petra</h3>
+                                <p>
+                                    Conhecida como a Cidade Rosa,
+                                    Petra foi construída pelos nabateus.
+                                    Suas construções esculpidas nas rochas
+                                    fazem dela um dos lugares históricos
+                                    mais impressionantes do mundo.
+                                </p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Petra+Jordan" target="_blank" rel="noopener noreferrer">
+                                    Ver localização →
+                                </a>
+                            </div>
+                        </div>
+                        <div class="info-destino info-wadi">
+                            <img src="https://images.pexels.com/photos/17472767/pexels-photo-17472767.jpeg" alt="Wadi Rum">
+                            <div class="info-texto">
+                                <span>02 • NATUREZA</span>
+                                <h3>Wadi Rum</h3>
+                                <p>
+                                    Um impressionante deserto conhecido
+                                    por suas montanhas de arenito,
+                                    enormes formações rochosas e
+                                    paisagens de areia avermelhada.
+                                </p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Wadi+Rum+Jordan" target="_blank" rel="noopener noreferrer">
+                                    Ver localização →
+                                </a>
+                            </div>
+                        </div>
+                        <div class="info-destino info-mar">
+                            <img src="https://images.pexels.com/photos/30645991/pexels-photo-30645991.jpeg" alt="Mar Morto">
+                            <div class="info-texto">
+                                <span>03 • GEOGRAFIA</span>
+                                <h3>Mar Morto</h3>
+                                <p>
+                                    O Mar Morto é famoso por sua elevada
+                                    concentração de sal, que permite
+                                    que as pessoas flutuem com facilidade.
+                                    É uma das regiões mais baixas
+                                    da superfície terrestre.
+                                </p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Dead+Sea+Jordan" target="_blank" rel="noopener noreferrer">
+                                    Ver localização →
+                                </a>
+                            </div>
+                        </div>
+                        <div class="info-destino info-amman">
+                            <img src="https://images.unsplash.com/photo-1548786811-dd6e453ccca7" alt="Amã">
+                            <div class="info-texto">
+                                <span>04 • CULTURA E HISTÓRIA</span>
+                                <h3>Amã</h3>
+                                <p>
+                                    Capital da Jordânia, Amã combina
+                                    construções modernas, mercados
+                                    tradicionais e importantes
+                                    patrimônios históricos.
+                                </p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Amman+Jordan" target="_blank" rel="noopener noreferrer">
+                                    Ver localização →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p class="mapa-observacao">
+                    Escolha um destino para visualizar suas informações.
+                    Os links permitem consultar sua localização no mapa.
+                </p>
+            </div>
+        </section>
+
+        <section id="realidade-virtual" class="secao vr-section">
+            <div class="container">
+                <p class="identificacao">TECNOLOGIA E HISTÓRIA</p>
+                <h2>Uma viagem até Petra em realidade virtual</h2>
+                <p class="texto-secao">
+                    Prepare-se para conhecer uma das cidades mais
+                    impressionantes do mundo por meio de uma
+                    experiência imersiva.
+                </p>
+                <div class="vr-card">
+                    <div class="vr-imagem">
+                        <img src="https://images.unsplash.com/photo-1579606032821-4e6161c81bd3" alt="Cidade histórica de Petra">
+                    </div>
+                    <div class="vr-conteudo">
+                        <span class="vr-etiqueta">EXPERIÊNCIA IMERSIVA</span>
+                        <h3>Conheça Petra de um novo ângulo</h3>
+                        <p>
+                            Explore monumentos históricos, paisagens
+                            e construções da antiga civilização nabateia
+                            por meio de uma experiência visual em 360°.
+                        </p>
+                        <a href="https://petra.panoramic-imaging.com//viewer.aspx?pano_id=953&fullscreen=True&showNavigation=True"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-vr">
+                            Iniciar experiência →
+                        </a>
+                    </div>
+                </div>
+                <p class="vr-aviso">
+                    A experiência pode variar conforme o dispositivo
+                    e a compatibilidade com visualização em 360°.
+            </p>
+            </div>
+        </section>
+    <footer>
+        <div class="container">
+            <h3>DESCUBRA A JORDÂNIA</h3>
+            <p>
+                Uma viagem pela história, cultura e paisagens
+                do Oriente Médio.
+            </p>
+            <p class="credito">
+                Projeto Integrador | Feira do Sesc Senac Caiobá
+                | Matinhos – PR
+            </p>
+            <a class="footer-sobre" href="sobre.html">
+                Conheça nossa equipe →
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>

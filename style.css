@@ -1,0 +1,696 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #26332e;
+    line-height: 1.6;
+}
+
+
+.navbar {
+    background-color: #183B35;
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 17px;
+    letter-spacing: .5px;
+    text-decoration: none;
+}
+
+.navbar-menu {
+    margin-left: auto;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 3px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 7px;
+    font-size: 13px;
+    transition: color .2s ease;
+}
+
+.nav-link:hover,
+.nav-link.ativo {
+    color: #D5AD70 !important;
+}
+
+.menu-toggle,
+.menu-button {
+    display: none;
+}
+.hero {
+    min-height: 600px;
+    background-image:
+        linear-gradient(rgba(0,0,0,.52), rgba(0,0,0,.52)),
+        url("https://images.unsplash.com/photo-1548786811-dd6e453ccca7");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1,
+.sobre-hero h1 {
+    font-size: clamp(38px, 6vw, 58px);
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.subtitulo {
+    color: #E5C18A;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    line-height: 1.8;
+}
+
+.btn-explorar {
+    display: inline-block;
+    background-color: #C99B52;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border: none;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.btn-explorar:hover {
+    background-color: #A97B37;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+.secao {
+    padding: 75px 15px;
+    text-align: center;
+}
+
+.secao h2 {
+    color: #183B35;
+    font-size: clamp(27px, 4vw, 34px);
+    margin: 8px 0 20px;
+    font-weight: 700;
+}
+
+.identificacao {
+    color: #B18A4A;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.texto-secao {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #626b65;
+}
+.destaque {
+    background-color: #F2EEE6;
+}
+.card-info {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    height: 100%;
+    border-radius: 8px;
+    box-shadow: 0 5px 18px rgba(24,59,53,.06);
+}
+.card-info h3 {
+    color: #B18A4A;
+    font-size: 18px;
+}
+.card-info p {
+    color: #183B35;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+.card-lugar {
+    background-color: white;
+    height: 100%;
+    text-align: left;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(24,59,53,.08);
+    transition: transform .2s ease;
+}
+.card-lugar:hover {
+    transform: translateY(-5px);
+}
+.card-lugar img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+.card-conteudo {
+    padding: 20px;
+}
+.card-conteudo h3 {
+    color: #183B35;
+    font-size: 21px;
+}
+.card-conteudo p {
+    color: #626b65;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+.mapa-section {
+    background-color: #F5F2EB;
+}
+.destinos {
+    margin-top: 30px;
+}
+.destinos input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.botoes-destinos {
+    text-align: center;
+    margin-bottom: 25px;
+}
+.botoes-destinos label {
+    background-color: white;
+    color: #183B35;
+    padding: 12px 20px;
+    margin: 5px;
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: .2s ease;
+}
+#petra:checked ~ .botoes-destinos label[for="petra"],
+#wadi:checked ~ .botoes-destinos label[for="wadi"],
+#mar:checked ~ .botoes-destinos label[for="mar"],
+#amman:checked ~ .botoes-destinos label[for="amman"] {
+    background-color: #183B35;
+    color: white;
+}
+.botoes-destinos label:hover {
+    outline: 2px solid #C99B52;
+}
+.painel-destinos {
+    max-width: 1000px;
+    margin: auto;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(24,59,53,.08);
+}
+.info-destino {
+    display: none;
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+}
+.info-destino img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+.info-texto {
+    padding: 30px;
+    align-self: center;
+}
+.info-texto span {
+    color: #B18A4A;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+.info-texto h3 {
+    color: #183B35;
+    font-size: 28px;
+    margin: 15px 0;
+}
+.info-texto p {
+    color: #626b65;
+    line-height: 1.7;
+}
+.info-texto a {
+    color: #A97B37;
+    text-decoration: none;
+    font-weight: 700;
+}
+.info-texto a:hover {
+    text-decoration: underline;
+}
+#petra:checked ~ .painel-destinos .info-petra,
+#wadi:checked ~ .painel-destinos .info-wadi,
+#mar:checked ~ .painel-destinos .info-mar,
+#amman:checked ~ .painel-destinos .info-amman {
+    display: grid;
+}
+.mapa-observacao {
+    color: #777;
+    font-size: 13px;
+    margin: 16px auto 0;
+}
+.vr-section {
+    background-color: #183B35;
+}
+.vr-section h2 {
+    color: white;
+}
+.vr-section .texto-secao {
+    color: #f3eee5;
+}
+.vr-card {
+    background-color: white;
+    margin: 30px auto 0;
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.vr-imagem img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    object-fit: cover;
+}
+.vr-conteudo {
+    padding: 35px;
+    align-self: center;
+}
+.vr-etiqueta {
+    color: #B18A4A;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.vr-conteudo h3 {
+    color: #183B35;
+    margin: 15px 0;
+}
+.vr-conteudo p {
+    color: #626b65;
+    line-height: 1.7;
+}
+.btn-vr {
+    display: inline-block;
+    background-color: #C99B52;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+.btn-vr:hover {
+    background-color: #A97B37;
+    color: white;
+}
+.vr-aviso {
+    color: white;
+    margin-top: 18px;
+    font-size: 13px;
+}
+.feiras-section {
+    background-color: white;
+}
+.feiras-aviso {
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background-color: #F2EEE6;
+    border-radius: 8px;
+}
+.feiras-icone {
+    color: #B18A4A;
+    font-size: 30px;
+}
+.feiras-aviso h3 {
+    color: #183B35;
+    margin: 10px 0;
+}
+.feiras-aviso p {
+    color: #626b65;
+    margin-bottom: 0;
+}
+.sobre-hero {
+    min-height: 390px;
+    padding: 80px 0;
+    display: flex;
+    align-items: center;
+    color: white;
+    background-image:
+        linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+        url("https://images.unsplash.com/photo-1548786811-dd6e453ccca7");
+    background-position: center;
+    background-size: cover;
+}
+.sobre-hero .container {
+    text-align: left;
+}
+.sobre-hero p:not(.subtitulo) {
+    max-width: 620px;
+    line-height: 1.8;
+}
+.sobre-intro {
+    background-color: white;
+}
+.sobre-card {
+    height: 100%;
+    padding: 30px 24px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 18px rgba(24,59,53,.07);
+    text-align: left;
+}
+.sobre-card span {
+    color: #B18A4A;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.sobre-card h3 {
+    color: #183B35;
+    margin: 12px 0;
+    font-size: 21px;
+}
+.sobre-card p {
+    color: #626b65;
+    margin-bottom: 0;
+}
+.equipe-section {
+    background-color: white;
+}
+.galeria-equipe {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 1100px;
+}
+.foto-equipe {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 6px 22px rgba(24,59,53,.12);
+    transition: transform .3s ease;
+}
+.foto-equipe:hover {
+    transform: translateY(-5px);
+}
+.foto-equipe img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+.legenda-foto {
+    padding: 22px;
+}
+.legenda-foto h3 {
+    color: #183B35;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+.legenda-foto p {
+    color: #626b65;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+.equipe-nomes {
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 30px;
+    text-align: left;
+    background-color: #F2EEE6;
+    border-left: 4px solid #C99B52;
+    border-radius: 6px;
+}
+.equipe-nomes h3 {
+    color: #183B35;
+    margin-bottom: 15px;
+}
+.equipe-nomes ul {
+    padding-left: 22px;
+    color: #404b45;
+    line-height: 2;
+}
+.sobre-escola {
+    background-color: white;
+}
+footer {
+    background-color: #183B35;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+footer h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+footer p {
+    font-size: 14px;
+}
+.credito {
+    color: #D5AD70;
+    margin-top: 20px;
+}
+.footer-sobre {
+    display: inline-block;
+    margin-top: 8px;
+    color: #E5C18A;
+    text-decoration: none;
+    font-size: 14px;
+}
+.footer-sobre:hover {
+    color: white;
+    text-decoration: underline;
+}
+@media (max-width: 991.98px) {
+    .menu-button {
+        display: flex;
+        width: 42px;
+        height: 38px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        border: 1px solid rgba(255,255,255,.45);
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 0;
+    }
+    .menu-button span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        background: white;
+    }
+    .navbar-menu {
+        display: none;
+        flex-basis: 100%;
+        width: 100%;
+        margin: 12px 0 0;
+    }
+    .menu-toggle:checked ~ .navbar-menu {
+        display: block;
+    }
+    .navbar-nav {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+    .nav-link {
+        display: block;
+        margin: 0;
+        padding: 9px 0;
+    }
+}
+@media (max-width: 768px) {
+    .hero {
+        min-height: 500px;
+    }
+    .secao {
+        padding: 58px 15px;
+    }
+    .info-destino,
+    .vr-card {
+        grid-template-columns: 1fr;
+    }
+    .info-destino img {
+        height: 230px;
+    }
+    .vr-imagem img {
+        height: 230px;
+        min-height: 0;
+    }
+    .vr-conteudo {
+        padding: 25px;
+    }
+    .botoes-destinos label {
+        padding: 10px 13px;
+        font-size: 13px;
+    }
+    .sobre-hero {
+        min-height: 340px;
+        padding: 60px 0;
+    }
+    .galeria-equipe {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .foto-equipe img {
+        height: auto;
+        max-height: 350px;
+        object-fit: cover;
+    }
+}
+@media (max-width: 420px) {
+    .navbar-brand {
+        font-size: 14px;
+    }
+    .hero h1,
+    .sobre-hero h1 {
+        font-size: 36px;
+    }
+    .botoes-destinos label {
+        margin: 4px 2px;
+        padding: 9px 10px;
+    }
+}
+.perfume-section {
+    background-color: #F2EEE6;
+}
+.perfume-subtitulo {
+    color: #626b65;
+    margin-bottom: 35px;
+}
+.perfume-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1050px;
+    margin: 35px auto 0;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(24, 59, 53, .12);
+    text-align: left;
+}
+.perfume-imagem {
+    background-color: #4b2b18;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.perfume-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+.perfume-conteudo {
+    padding: 40px;
+    align-self: center;
+}
+.perfume-etiqueta {
+    color: #B18A4A;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+.perfume-conteudo h3 {
+    color: #183B35;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 15px 0;
+}
+.perfume-conteudo p {
+    color: #626b65;
+    line-height: 1.8;
+}
+.perfume-descricao {
+    font-size: 17px;
+    color: #183B35 !important;
+}
+.perfume-detalhes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+.perfume-detalhes div {
+    border-left: 2px solid #C99B52;
+    padding-left: 12px;
+}
+.perfume-detalhes span {
+    color: #B18A4A;
+    font-size: 12px;
+    font-weight: bold;
+}
+.perfume-detalhes h4 {
+    color: #183B35;
+    font-size: 16px;
+    margin: 5px 0;
+}
+.perfume-detalhes p {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+.perfume-frase {
+    color: #A97B37 !important;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+    margin-top: 30px;
+}
+@media (max-width: 768px) {
+    .perfume-container {
+        grid-template-columns: 1fr;
+    }
+    .perfume-imagem img {
+        max-height: 600px;
+        object-fit: contain;
+    }
+    .perfume-conteudo {
+        padding: 25px;
+    }
+    .perfume-conteudo h3 {
+        font-size: 30px;
+    }
+}
